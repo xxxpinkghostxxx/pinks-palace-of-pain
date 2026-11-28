@@ -65,7 +65,7 @@
 64 is Occupied by WitherBoss(net.minecraft.entity.boss.EntityWither)
 65 is Occupied by Bat(net.minecraft.entity.passive.EntityBat)
 66 is Occupied by Witch(net.minecraft.entity.monster.EntityWitch)
-67 is Occupied by Void Monster(Reika.VoidMonster.Entity.EntityVoidMonster)
+67 is Avaible
 68 is Avaible
 69 is Avaible
 70 is Avaible

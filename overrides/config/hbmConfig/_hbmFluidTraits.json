@@ -4,7 +4,6 @@
     "gaseous": {}
   },
   "WATER": {
-    "liquid": {},
     "unsiphonable": {},
     "heatable": {
       "steps": [
@@ -33,12 +32,12 @@
           "heatReq": 2500
         }
       ],
-      "BOILER": 1.0,
-      "HEATEXCHANGER": 0.25
-    }
+      "HEATEXCHANGER": 0.25,
+      "BOILER": 1.0
+    },
+    "liquid": {}
   },
   "HEAVYWATER": {
-    "liquid": {},
     "pwrmoderator": {
       "multiplier": 1.25
     },
@@ -52,24 +51,33 @@
         }
       ],
       "PWR": 1.0
-    }
+    },
+    "liquid": {}
   },
   "HEAVYWATER_HOT": {
-    "viscous": {},
-    "liquid": {},
     "coolable": {
       "coolsTo": "HEAVYWATER",
       "amountReq": 1,
       "amountProd": 1,
       "heatEnergy": 300,
       "HEATEXCHANGER": 1.0
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "LAVA": {
     "viscous": {},
     "liquid": {}
   },
   "STEAM": {
+    "coolable": {
+      "coolsTo": "SPENTSTEAM",
+      "amountReq": 100,
+      "amountProd": 1,
+      "heatEnergy": 200,
+      "HEATEXCHANGER": 0.5,
+      "TURBINE": 1.0
+    },
     "unsiphonable": {},
     "gaseous": {},
     "heatable": {
@@ -81,19 +89,19 @@
           "heatReq": 2
         }
       ],
-      "BOILER": 1.0,
-      "HEATEXCHANGER": 0.25
-    },
-    "coolable": {
-      "coolsTo": "SPENTSTEAM",
-      "amountReq": 100,
-      "amountProd": 1,
-      "heatEnergy": 200,
-      "HEATEXCHANGER": 0.5,
-      "TURBINE": 1.0
+      "HEATEXCHANGER": 0.25,
+      "BOILER": 1.0
     }
   },
   "HOTSTEAM": {
+    "coolable": {
+      "coolsTo": "STEAM",
+      "amountReq": 1,
+      "amountProd": 10,
+      "heatEnergy": 2,
+      "HEATEXCHANGER": 0.5,
+      "TURBINE": 1.0
+    },
     "unsiphonable": {},
     "gaseous": {},
     "heatable": {
@@ -105,19 +113,19 @@
           "heatReq": 18
         }
       ],
-      "BOILER": 1.0,
-      "HEATEXCHANGER": 0.25
-    },
-    "coolable": {
-      "coolsTo": "STEAM",
-      "amountReq": 1,
-      "amountProd": 10,
-      "heatEnergy": 2,
-      "HEATEXCHANGER": 0.5,
-      "TURBINE": 1.0
+      "HEATEXCHANGER": 0.25,
+      "BOILER": 1.0
     }
   },
   "SUPERHOTSTEAM": {
+    "coolable": {
+      "coolsTo": "HOTSTEAM",
+      "amountReq": 1,
+      "amountProd": 10,
+      "heatEnergy": 18,
+      "HEATEXCHANGER": 0.5,
+      "TURBINE": 1.0
+    },
     "unsiphonable": {},
     "gaseous": {},
     "heatable": {
@@ -129,21 +137,11 @@
           "heatReq": 120
         }
       ],
-      "BOILER": 1.0,
-      "HEATEXCHANGER": 0.25
-    },
-    "coolable": {
-      "coolsTo": "HOTSTEAM",
-      "amountReq": 1,
-      "amountProd": 10,
-      "heatEnergy": 18,
-      "HEATEXCHANGER": 0.5,
-      "TURBINE": 1.0
+      "HEATEXCHANGER": 0.25,
+      "BOILER": 1.0
     }
   },
   "ULTRAHOTSTEAM": {
-    "unsiphonable": {},
-    "gaseous": {},
     "coolable": {
       "coolsTo": "SUPERHOTSTEAM",
       "amountReq": 1,
@@ -151,23 +149,24 @@
       "heatEnergy": 120,
       "HEATEXCHANGER": 0.5,
       "TURBINE": 1.0
-    }
-  },
-  "SPENTSTEAM": {
-    "nocontainer": {},
+    },
+    "unsiphonable": {},
     "gaseous": {}
   },
-  "CARBONDIOXIDE": {
+  "SPENTSTEAM": {
     "gaseous": {},
+    "nocontainer": {}
+  },
+  "CARBONDIOXIDE": {
     "polluting": {
       "release": {
         "POISON": 2.0000001E-5
       },
       "burn": {}
-    }
+    },
+    "gaseous": {}
   },
   "COOLANT": {
-    "liquid": {},
     "heatable": {
       "steps": [
         {
@@ -177,23 +176,23 @@
           "heatReq": 300
         }
       ],
-      "ICF": 1.0,
       "HEATEXCHANGER": 1.0,
-      "PWR": 1.0
-    }
+      "PWR": 1.0,
+      "ICF": 1.0
+    },
+    "liquid": {}
   },
   "COOLANT_HOT": {
-    "liquid": {},
     "coolable": {
       "coolsTo": "COOLANT",
       "amountReq": 1,
       "amountProd": 1,
       "heatEnergy": 300,
       "HEATEXCHANGER": 1.0
-    }
+    },
+    "liquid": {}
   },
   "PERFLUOROMETHYL": {
-    "liquid": {},
     "heatable": {
       "steps": [
         {
@@ -203,13 +202,13 @@
           "heatReq": 300
         }
       ],
-      "ICF": 1.0,
       "HEATEXCHANGER": 1.0,
-      "PWR": 1.0
-    }
+      "PWR": 1.0,
+      "ICF": 1.0
+    },
+    "liquid": {}
   },
   "PERFLUOROMETHYL_COLD": {
-    "liquid": {},
     "heatable": {
       "steps": [
         {
@@ -220,28 +219,27 @@
         }
       ],
       "PA": 1.0
-    }
+    },
+    "liquid": {}
   },
   "PERFLUOROMETHYL_HOT": {
-    "liquid": {},
     "coolable": {
       "coolsTo": "PERFLUOROMETHYL",
       "amountReq": 1,
       "amountProd": 1,
       "heatEnergy": 300,
       "HEATEXCHANGER": 1.0
-    }
+    },
+    "liquid": {}
   },
   "CRYOGEL": {
     "viscous": {},
     "liquid": {}
   },
   "MUG": {
-    "liquid": {},
     "pwrmoderator": {
       "multiplier": 1.15
     },
-    "delicious": {},
     "heatable": {
       "steps": [
         {
@@ -251,26 +249,25 @@
           "heatReq": 400
         }
       ],
-      "ICF": 1.25,
       "HEATEXCHANGER": 1.0,
-      "PWR": 1.0
-    }
+      "PWR": 1.0,
+      "ICF": 1.25
+    },
+    "delicious": {},
+    "liquid": {}
   },
   "MUG_HOT": {
-    "liquid": {},
-    "delicious": {},
     "coolable": {
       "coolsTo": "MUG",
       "amountReq": 1,
       "amountProd": 1,
       "heatEnergy": 400,
       "HEATEXCHANGER": 1.0
-    }
+    },
+    "delicious": {},
+    "liquid": {}
   },
   "BLOOD": {
-    "viscous": {},
-    "liquid": {},
-    "delicious": {},
     "heatable": {
       "steps": [
         {
@@ -280,24 +277,25 @@
           "heatReq": 500
         }
       ],
-      "ICF": 1.25,
-      "HEATEXCHANGER": 1.0
-    }
+      "HEATEXCHANGER": 1.0,
+      "ICF": 1.25
+    },
+    "delicious": {},
+    "viscous": {},
+    "liquid": {}
   },
   "BLOOD_HOT": {
-    "viscous": {},
-    "liquid": {},
     "coolable": {
       "coolsTo": "BLOOD",
       "amountReq": 1,
       "amountProd": 1,
       "heatEnergy": 500,
       "HEATEXCHANGER": 1.0
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "SODIUM": {
-    "viscous": {},
-    "liquid": {},
     "heatable": {
       "steps": [
         {
@@ -307,24 +305,24 @@
           "heatReq": 400
         }
       ],
-      "ICF": 3.0,
-      "PWR": 2.5
-    }
+      "PWR": 2.5,
+      "ICF": 3.0
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "SODIUM_HOT": {
-    "viscous": {},
-    "liquid": {},
     "coolable": {
       "coolsTo": "SODIUM",
       "amountReq": 1,
       "amountProd": 1,
       "heatEnergy": 400,
       "HEATEXCHANGER": 1.0
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "LEAD": {
-    "viscous": {},
-    "liquid": {},
     "pwrmoderator": {
       "multiplier": 0.75
     },
@@ -337,24 +335,27 @@
           "heatReq": 800
         }
       ],
-      "ICF": 4.0,
-      "PWR": 0.75
-    }
+      "PWR": 0.75,
+      "ICF": 4.0
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "LEAD_HOT": {
-    "viscous": {},
-    "liquid": {},
     "coolable": {
       "coolsTo": "LEAD",
       "amountReq": 1,
       "amountProd": 1,
       "heatEnergy": 680,
       "HEATEXCHANGER": 1.0
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "THORIUM_SALT": {
-    "viscous": {},
-    "liquid": {},
+    "corrosive": {
+      "rating": 65
+    },
     "pwrmoderator": {
       "multiplier": 2.5
     },
@@ -369,13 +370,13 @@
       ],
       "PWR": 1.0
     },
-    "corrosive": {
-      "rating": 65
-    }
+    "viscous": {},
+    "liquid": {}
   },
   "THORIUM_SALT_HOT": {
-    "viscous": {},
-    "liquid": {},
+    "corrosive": {
+      "rating": 65
+    },
     "coolable": {
       "coolsTo": "THORIUM_SALT_DEPLETED",
       "amountReq": 1,
@@ -383,49 +384,48 @@
       "heatEnergy": 400,
       "HEATEXCHANGER": 1.0
     },
-    "corrosive": {
-      "rating": 65
-    }
+    "viscous": {},
+    "liquid": {}
   },
   "THORIUM_SALT_DEPLETED": {
-    "viscous": {},
-    "liquid": {},
     "corrosive": {
       "rating": 65
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "HYDROGEN": {
-    "liquid": {},
+    "flammable": {
+      "energy": 5000
+    },
     "combustible": {
       "energy": 10000,
       "grade": "HIGH"
     },
     "gaseous_art": {},
-    "flammable": {
-      "energy": 5000
-    }
+    "liquid": {}
   },
   "DEUTERIUM": {
+    "flammable": {
+      "energy": 5000
+    },
     "gaseous": {},
     "combustible": {
       "energy": 10000,
       "grade": "HIGH"
-    },
-    "flammable": {
-      "energy": 5000
     }
   },
   "TRITIUM": {
-    "gaseous": {},
-    "ventradiation": {
-      "radiation": 0.0010000000474974513
+    "flammable": {
+      "energy": 5000
     },
+    "gaseous": {},
     "combustible": {
       "energy": 10000,
       "grade": "HIGH"
     },
-    "flammable": {
-      "energy": 5000
+    "ventradiation": {
+      "radiation": 0.0010000000474974513
     }
   },
   "HELIUM3": {
@@ -435,17 +435,17 @@
     "gaseous": {}
   },
   "OXYGEN": {
-    "liquid": {},
-    "gaseous_art": {}
+    "gaseous_art": {},
+    "liquid": {}
   },
   "XENON": {
     "gaseous": {}
   },
   "CHLORINE": {
-    "gaseous": {},
     "corrosive": {
       "rating": 25
     },
+    "gaseous": {},
     "toxin": {
       "entries": [
         {
@@ -460,27 +460,13 @@
     }
   },
   "MERCURY": {
-    "liquid": {},
     "poison": {
       "level": 2,
       "withering": false
-    }
+    },
+    "liquid": {}
   },
   "OIL": {
-    "viscous": {},
-    "liquid": {},
-    "heatable": {
-      "steps": [
-        {
-          "typeProduced": "HOTOIL",
-          "amountReq": 1,
-          "amountProd": 1,
-          "heatReq": 10
-        }
-      ],
-      "BOILER": 1.0,
-      "HEATEXCHANGER": 1.0
-    },
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -491,11 +477,31 @@
     },
     "flammable": {
       "energy": 25000
-    }
+    },
+    "heatable": {
+      "steps": [
+        {
+          "typeProduced": "HOTOIL",
+          "amountReq": 1,
+          "amountProd": 1,
+          "heatReq": 10
+        }
+      ],
+      "HEATEXCHANGER": 1.0,
+      "BOILER": 1.0
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "OIL_DS": {
-    "viscous": {},
-    "liquid": {},
+    "polluting": {
+      "release": {
+        "POISON": 5.0E-5
+      },
+      "burn": {
+        "SOOT": 0.004
+      }
+    },
     "heatable": {
       "steps": [
         {
@@ -505,36 +511,16 @@
           "heatReq": 10
         }
       ],
-      "BOILER": 1.0,
-      "HEATEXCHANGER": 1.0
-    },
-    "polluting": {
-      "release": {
-        "POISON": 5.0E-5
-      },
-      "burn": {
-        "SOOT": 0.004
-      }
+      "HEATEXCHANGER": 1.0,
+      "BOILER": 1.0
     },
     "flammable": {
       "energy": 50000
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "CRACKOIL": {
-    "viscous": {},
-    "liquid": {},
-    "heatable": {
-      "steps": [
-        {
-          "typeProduced": "HOTCRACKOIL",
-          "amountReq": 1,
-          "amountProd": 1,
-          "heatReq": 10
-        }
-      ],
-      "BOILER": 1.0,
-      "HEATEXCHANGER": 1.0
-    },
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -545,11 +531,31 @@
     },
     "flammable": {
       "energy": 31200
-    }
+    },
+    "heatable": {
+      "steps": [
+        {
+          "typeProduced": "HOTCRACKOIL",
+          "amountReq": 1,
+          "amountProd": 1,
+          "heatReq": 10
+        }
+      ],
+      "HEATEXCHANGER": 1.0,
+      "BOILER": 1.0
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "CRACKOIL_DS": {
-    "viscous": {},
-    "liquid": {},
+    "polluting": {
+      "release": {
+        "POISON": 5.0E-5
+      },
+      "burn": {
+        "SOOT": 0.004
+      }
+    },
     "heatable": {
       "steps": [
         {
@@ -559,24 +565,16 @@
           "heatReq": 10
         }
       ],
-      "BOILER": 1.0,
-      "HEATEXCHANGER": 1.0
-    },
-    "polluting": {
-      "release": {
-        "POISON": 5.0E-5
-      },
-      "burn": {
-        "SOOT": 0.004
-      }
+      "HEATEXCHANGER": 1.0,
+      "BOILER": 1.0
     },
     "flammable": {
       "energy": 62500
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "COALOIL": {
-    "viscous": {},
-    "liquid": {},
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -587,11 +585,11 @@
     },
     "flammable": {
       "energy": 1100000
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "OIL_COKER": {
-    "viscous": {},
-    "liquid": {},
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -602,11 +600,11 @@
     },
     "flammable": {
       "energy": 31200
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "HOTOIL": {
-    "viscous": {},
-    "liquid": {},
     "coolable": {
       "coolsTo": "OIL",
       "amountReq": 1,
@@ -621,11 +619,11 @@
       "burn": {
         "SOOT": 0.004
       }
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "HOTOIL_DS": {
-    "viscous": {},
-    "liquid": {},
     "coolable": {
       "coolsTo": "OIL_DS",
       "amountReq": 1,
@@ -640,11 +638,11 @@
       "burn": {
         "SOOT": 0.004
       }
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "HOTCRACKOIL": {
-    "viscous": {},
-    "liquid": {},
     "coolable": {
       "coolsTo": "CRACKOIL",
       "amountReq": 1,
@@ -659,11 +657,11 @@
       "burn": {
         "SOOT": 0.004
       }
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "HOTCRACKOIL_DS": {
-    "viscous": {},
-    "liquid": {},
     "coolable": {
       "coolsTo": "CRACKOIL_DS",
       "amountReq": 1,
@@ -678,15 +676,11 @@
       "burn": {
         "SOOT": 0.004
       }
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "HEAVYOIL": {
-    "viscous": {},
-    "liquid": {},
-    "combustible": {
-      "energy": 68700,
-      "grade": "LOW"
-    },
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -697,15 +691,15 @@
     },
     "flammable": {
       "energy": 55000
-    }
-  },
-  "HEAVYOIL_VACUUM": {
-    "viscous": {},
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 234000,
+      "energy": 68700,
       "grade": "LOW"
     },
+    "viscous": {},
+    "liquid": {}
+  },
+  "HEAVYOIL_VACUUM": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -716,15 +710,15 @@
     },
     "flammable": {
       "energy": 187000
-    }
+    },
+    "combustible": {
+      "energy": 234000,
+      "grade": "LOW"
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "NAPHTHA": {
-    "viscous": {},
-    "liquid": {},
-    "combustible": {
-      "energy": 165000,
-      "grade": "MEDIUM"
-    },
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -735,15 +729,15 @@
     },
     "flammable": {
       "energy": 110000
-    }
-  },
-  "NAPHTHA_DS": {
-    "viscous": {},
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 330000,
+      "energy": 165000,
       "grade": "MEDIUM"
     },
+    "viscous": {},
+    "liquid": {}
+  },
+  "NAPHTHA_DS": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -754,15 +748,15 @@
     },
     "flammable": {
       "energy": 220000
-    }
-  },
-  "NAPHTHA_CRACK": {
-    "viscous": {},
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 128000,
+      "energy": 330000,
       "grade": "MEDIUM"
     },
+    "viscous": {},
+    "liquid": {}
+  },
+  "NAPHTHA_CRACK": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -773,15 +767,15 @@
     },
     "flammable": {
       "energy": 85900
-    }
-  },
-  "NAPHTHA_COKER": {
-    "viscous": {},
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 187000,
+      "energy": 128000,
       "grade": "MEDIUM"
     },
+    "viscous": {},
+    "liquid": {}
+  },
+  "NAPHTHA_COKER": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -792,15 +786,15 @@
     },
     "flammable": {
       "energy": 125000
-    }
+    },
+    "combustible": {
+      "energy": 187000,
+      "grade": "MEDIUM"
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "REFORMATE": {
-    "viscous": {},
-    "liquid": {},
-    "combustible": {
-      "energy": 6000000,
-      "grade": "HIGH"
-    },
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -811,14 +805,15 @@
     },
     "flammable": {
       "energy": 2400000
-    }
+    },
+    "combustible": {
+      "energy": 6000000,
+      "grade": "HIGH"
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "LIGHTOIL": {
-    "liquid": {},
-    "combustible": {
-      "energy": 2200000,
-      "grade": "MEDIUM"
-    },
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -829,14 +824,14 @@
     },
     "flammable": {
       "energy": 1460000
-    }
-  },
-  "LIGHTOIL_DS": {
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 4400000,
+      "energy": 2200000,
       "grade": "MEDIUM"
     },
+    "liquid": {}
+  },
+  "LIGHTOIL_DS": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -847,14 +842,14 @@
     },
     "flammable": {
       "energy": 2930000
-    }
-  },
-  "LIGHTOIL_CRACK": {
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 1370000,
+      "energy": 4400000,
       "grade": "MEDIUM"
     },
+    "liquid": {}
+  },
+  "LIGHTOIL_CRACK": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -865,14 +860,14 @@
     },
     "flammable": {
       "energy": 916000
-    }
-  },
-  "LIGHTOIL_VACUUM": {
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 4500000,
+      "energy": 1370000,
       "grade": "MEDIUM"
     },
+    "liquid": {}
+  },
+  "LIGHTOIL_VACUUM": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -883,11 +878,14 @@
     },
     "flammable": {
       "energy": 3000000
-    }
+    },
+    "combustible": {
+      "energy": 4500000,
+      "grade": "MEDIUM"
+    },
+    "liquid": {}
   },
   "BITUMEN": {
-    "viscous": {},
-    "liquid": {},
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -895,15 +893,11 @@
       "burn": {
         "SOOT": 0.004
       }
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "SMEAR": {
-    "viscous": {},
-    "liquid": {},
-    "combustible": {
-      "energy": 103000,
-      "grade": "LOW"
-    },
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -914,15 +908,15 @@
     },
     "flammable": {
       "energy": 82500
-    }
-  },
-  "HEATINGOIL": {
-    "viscous": {},
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 489000,
+      "energy": 103000,
       "grade": "LOW"
     },
+    "viscous": {},
+    "liquid": {}
+  },
+  "HEATINGOIL": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -933,15 +927,15 @@
     },
     "flammable": {
       "energy": 391000
-    }
-  },
-  "HEATINGOIL_VACUUM": {
-    "viscous": {},
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 1640000,
+      "energy": 489000,
       "grade": "LOW"
     },
+    "viscous": {},
+    "liquid": {}
+  },
+  "HEATINGOIL_VACUUM": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -952,15 +946,15 @@
     },
     "flammable": {
       "energy": 1310000
-    }
-  },
-  "RECLAIMED": {
-    "viscous": {},
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 141000,
+      "energy": 1640000,
       "grade": "LOW"
     },
+    "viscous": {},
+    "liquid": {}
+  },
+  "RECLAIMED": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -971,10 +965,15 @@
     },
     "flammable": {
       "energy": 113000
-    }
+    },
+    "combustible": {
+      "energy": 141000,
+      "grade": "LOW"
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "LUBRICANT": {
-    "liquid": {},
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -982,14 +981,10 @@
       "burn": {
         "SOOT": 0.004
       }
-    }
+    },
+    "liquid": {}
   },
   "GAS": {
-    "gaseous": {},
-    "combustible": {
-      "energy": 75000,
-      "grade": "GAS"
-    },
     "polluting": {
       "release": {},
       "burn": {
@@ -998,30 +993,30 @@
     },
     "flammable": {
       "energy": 50000
+    },
+    "gaseous": {},
+    "combustible": {
+      "energy": 75000,
+      "grade": "GAS"
     }
   },
   "GAS_COKER": {
-    "gaseous": {},
-    "combustible": {
-      "energy": 93700,
-      "grade": "GAS"
-    },
     "polluting": {
       "release": {},
       "burn": {
         "SOOT": 2.0E-4
       }
     },
+    "gaseous": {},
     "flammable": {
       "energy": 62500
+    },
+    "combustible": {
+      "energy": 93700,
+      "grade": "GAS"
     }
   },
   "PETROLEUM": {
-    "gaseous": {},
-    "combustible": {
-      "energy": 2470000,
-      "grade": "GAS"
-    },
     "polluting": {
       "release": {},
       "burn": {
@@ -1030,12 +1025,20 @@
     },
     "flammable": {
       "energy": 1650000
+    },
+    "gaseous": {},
+    "combustible": {
+      "energy": 2470000,
+      "grade": "GAS"
     }
   },
   "SOURGAS": {
-    "gaseous": {},
     "corrosive": {
       "rating": 10
+    },
+    "poison": {
+      "level": 1,
+      "withering": false
     },
     "polluting": {
       "release": {},
@@ -1043,20 +1046,12 @@
         "SOOT": 2.0E-4
       }
     },
-    "poison": {
-      "level": 1,
-      "withering": false
-    },
+    "gaseous": {},
     "flammable": {
       "energy": 250000
     }
   },
   "LPG": {
-    "liquid": {},
-    "combustible": {
-      "energy": 4530000,
-      "grade": "HIGH"
-    },
     "polluting": {
       "release": {},
       "burn": {
@@ -1065,31 +1060,34 @@
     },
     "flammable": {
       "energy": 1810000
-    }
+    },
+    "combustible": {
+      "energy": 4530000,
+      "grade": "HIGH"
+    },
+    "liquid": {}
   },
   "SYNGAS": {
     "gaseous": {},
+    "flammable": {
+      "energy": 1650000
+    },
     "combustible": {
       "energy": 2060000,
       "grade": "GAS"
-    },
-    "flammable": {
-      "energy": 1650000
     }
   },
   "OXYHYDROGEN": {
     "gaseous": {},
+    "flammable": {
+      "energy": 5000
+    },
     "combustible": {
       "energy": 15000,
       "grade": "GAS"
-    },
-    "flammable": {
-      "energy": 5000
     }
   },
   "AROMATICS": {
-    "viscous": {},
-    "liquid": {},
     "polluting": {
       "release": {},
       "burn": {
@@ -1098,10 +1096,11 @@
     },
     "flammable": {
       "energy": 458000
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "UNSATURATEDS": {
-    "gaseous": {},
     "polluting": {
       "release": {},
       "burn": {
@@ -1110,15 +1109,10 @@
     },
     "flammable": {
       "energy": 3660000
-    }
+    },
+    "gaseous": {}
   },
   "XYLENE": {
-    "viscous": {},
-    "liquid": {},
-    "combustible": {
-      "energy": 7870000,
-      "grade": "HIGH"
-    },
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1129,30 +1123,31 @@
     },
     "flammable": {
       "energy": 3150000
-    }
+    },
+    "combustible": {
+      "energy": 7870000,
+      "grade": "HIGH"
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "REFORMGAS": {
-    "gaseous": {},
-    "combustible": {
-      "energy": 15700000,
-      "grade": "GAS"
-    },
     "polluting": {
       "release": {},
       "burn": {
         "SOOT": 2.0E-4
       }
     },
+    "gaseous": {},
     "flammable": {
       "energy": 10500000
+    },
+    "combustible": {
+      "energy": 15700000,
+      "grade": "GAS"
     }
   },
   "DIESEL": {
-    "liquid": {},
-    "combustible": {
-      "energy": 1370000,
-      "grade": "HIGH"
-    },
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1163,14 +1158,14 @@
     },
     "flammable": {
       "energy": 550000
-    }
-  },
-  "DIESEL_REFORM": {
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 3430000,
+      "energy": 1370000,
       "grade": "HIGH"
     },
+    "liquid": {}
+  },
+  "DIESEL_REFORM": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1181,14 +1176,14 @@
     },
     "flammable": {
       "energy": 1370000
-    }
-  },
-  "DIESEL_CRACK": {
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 1280000,
+      "energy": 3430000,
       "grade": "HIGH"
     },
+    "liquid": {}
+  },
+  "DIESEL_CRACK": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1199,14 +1194,14 @@
     },
     "flammable": {
       "energy": 515000
-    }
-  },
-  "DIESEL_CRACK_REFORM": {
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 3210000,
+      "energy": 1280000,
       "grade": "HIGH"
     },
+    "liquid": {}
+  },
+  "DIESEL_CRACK_REFORM": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1217,14 +1212,14 @@
     },
     "flammable": {
       "energy": 1280000
-    }
+    },
+    "combustible": {
+      "energy": 3210000,
+      "grade": "HIGH"
+    },
+    "liquid": {}
   },
   "KEROSENE": {
-    "liquid": {},
-    "combustible": {
-      "energy": 3850000,
-      "grade": "AERO"
-    },
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1235,14 +1230,14 @@
     },
     "flammable": {
       "energy": 2560000
-    }
-  },
-  "KEROSENE_REFORM": {
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 9600000,
+      "energy": 3850000,
       "grade": "AERO"
     },
+    "liquid": {}
+  },
+  "KEROSENE_REFORM": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1253,14 +1248,14 @@
     },
     "flammable": {
       "energy": 6400000
-    }
+    },
+    "combustible": {
+      "energy": 9600000,
+      "grade": "AERO"
+    },
+    "liquid": {}
   },
   "PETROIL": {
-    "liquid": {},
-    "combustible": {
-      "energy": 195000,
-      "grade": "MEDIUM"
-    },
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1271,14 +1266,14 @@
     },
     "flammable": {
       "energy": 130000
-    }
-  },
-  "PETROIL_LEADED": {
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 293000,
+      "energy": 195000,
       "grade": "MEDIUM"
     },
+    "liquid": {}
+  },
+  "PETROIL_LEADED": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5,
@@ -1291,14 +1286,14 @@
     },
     "flammable": {
       "energy": 195000
-    }
+    },
+    "combustible": {
+      "energy": 293000,
+      "grade": "MEDIUM"
+    },
+    "liquid": {}
   },
   "GASOLINE": {
-    "liquid": {},
-    "combustible": {
-      "energy": 1510000,
-      "grade": "HIGH"
-    },
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1309,14 +1304,14 @@
     },
     "flammable": {
       "energy": 605000
-    }
-  },
-  "GASOLINE_LEADED": {
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 2260000,
+      "energy": 1510000,
       "grade": "HIGH"
     },
+    "liquid": {}
+  },
+  "GASOLINE_LEADED": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5,
@@ -1329,14 +1324,14 @@
     },
     "flammable": {
       "energy": 907000
-    }
+    },
+    "combustible": {
+      "energy": 2260000,
+      "grade": "HIGH"
+    },
+    "liquid": {}
   },
   "COALGAS": {
-    "liquid": {},
-    "combustible": {
-      "energy": 9520000,
-      "grade": "MEDIUM"
-    },
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1347,14 +1342,14 @@
     },
     "flammable": {
       "energy": 6350000
-    }
-  },
-  "COALGAS_LEADED": {
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 14200000,
+      "energy": 9520000,
       "grade": "MEDIUM"
     },
+    "liquid": {}
+  },
+  "COALGAS_LEADED": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5,
@@ -1367,11 +1362,14 @@
     },
     "flammable": {
       "energy": 9520000
-    }
+    },
+    "combustible": {
+      "energy": 14200000,
+      "grade": "MEDIUM"
+    },
+    "liquid": {}
   },
   "COALCREOSOTE": {
-    "viscous": {},
-    "liquid": {},
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1382,11 +1380,11 @@
     },
     "flammable": {
       "energy": 250000
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "WOODOIL": {
-    "viscous": {},
-    "liquid": {},
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1397,14 +1395,11 @@
     },
     "flammable": {
       "energy": 110000
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "BIOGAS": {
-    "gaseous": {},
-    "combustible": {
-      "energy": 78100,
-      "grade": "GAS"
-    },
     "polluting": {
       "release": {},
       "burn": {
@@ -1413,14 +1408,14 @@
     },
     "flammable": {
       "energy": 62500
+    },
+    "gaseous": {},
+    "combustible": {
+      "energy": 78100,
+      "grade": "GAS"
     }
   },
   "BIOFUEL": {
-    "liquid": {},
-    "combustible": {
-      "energy": 1250000,
-      "grade": "HIGH"
-    },
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1431,14 +1426,14 @@
     },
     "flammable": {
       "energy": 500000
-    }
-  },
-  "ETHANOL": {
-    "liquid": {},
+    },
     "combustible": {
-      "energy": 687000,
+      "energy": 1250000,
       "grade": "HIGH"
     },
+    "liquid": {}
+  },
+  "ETHANOL": {
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1449,10 +1444,14 @@
     },
     "flammable": {
       "energy": 275000
-    }
+    },
+    "combustible": {
+      "energy": 687000,
+      "grade": "HIGH"
+    },
+    "liquid": {}
   },
   "FISHOIL": {
-    "liquid": {},
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1463,10 +1462,10 @@
     },
     "flammable": {
       "energy": 75000
-    }
+    },
+    "liquid": {}
   },
   "SUNFLOWEROIL": {
-    "liquid": {},
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1477,14 +1476,10 @@
     },
     "flammable": {
       "energy": 50000
-    }
+    },
+    "liquid": {}
   },
   "NITAN": {
-    "liquid": {},
-    "combustible": {
-      "energy": 160000000,
-      "grade": "HIGH"
-    },
     "polluting": {
       "release": {
         "POISON": 5.0E-5
@@ -1495,18 +1490,17 @@
     },
     "flammable": {
       "energy": 64000000
-    }
+    },
+    "combustible": {
+      "energy": 160000000,
+      "grade": "HIGH"
+    },
+    "liquid": {}
   },
   "DHC": {
     "gaseous": {}
   },
   "BALEFIRE": {
-    "viscous": {},
-    "liquid": {},
-    "combustible": {
-      "energy": 640000000,
-      "grade": "HIGH"
-    },
     "corrosive": {
       "rating": 50
     },
@@ -1520,12 +1514,18 @@
     },
     "flammable": {
       "energy": 256000000
-    }
+    },
+    "combustible": {
+      "energy": 640000000,
+      "grade": "HIGH"
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "SALIENT": {
+    "delicious": {},
     "viscous": {},
-    "liquid": {},
-    "delicious": {}
+    "liquid": {}
   },
   "SEEDSLURRY": {
     "viscous": {},
@@ -1548,19 +1548,18 @@
     "liquid": {}
   },
   "PEROXIDE": {
-    "liquid": {},
     "corrosive": {
       "rating": 40
-    }
+    },
+    "liquid": {}
   },
   "SULFURIC_ACID": {
-    "liquid": {},
     "corrosive": {
       "rating": 50
-    }
+    },
+    "liquid": {}
   },
   "NITRIC_ACID": {
-    "liquid": {},
     "corrosive": {
       "rating": 60
     },
@@ -1569,109 +1568,107 @@
         "POISON": 5.0E-4
       },
       "burn": {}
-    }
+    },
+    "liquid": {}
   },
   "SOLVENT": {
-    "liquid": {},
     "corrosive": {
       "rating": 30
     },
     "flammable": {
       "energy": 100000
-    }
+    },
+    "liquid": {}
   },
   "RADIOSOLVENT": {
-    "liquid": {},
     "corrosive": {
       "rating": 50
     },
     "flammable": {
       "energy": 150000
-    }
+    },
+    "liquid": {}
   },
   "SCHRABIDIC": {
-    "liquid": {},
-    "ventradiation": {
-      "radiation": 1.0
-    },
     "corrosive": {
       "rating": 75
     },
     "poison": {
       "level": 2,
       "withering": true
-    }
-  },
-  "UF6": {
-    "ventradiation": {
-      "radiation": 0.20000000298023224
     },
-    "gaseous": {},
-    "corrosive": {
-      "rating": 15
-    }
-  },
-  "PUF6": {
-    "ventradiation": {
-      "radiation": 0.10000000149011612
-    },
-    "gaseous": {},
-    "corrosive": {
-      "rating": 15
-    }
-  },
-  "SAS3": {
-    "liquid": {},
     "ventradiation": {
       "radiation": 1.0
     },
+    "liquid": {}
+  },
+  "UF6": {
     "corrosive": {
-      "rating": 30
+      "rating": 15
+    },
+    "gaseous": {},
+    "ventradiation": {
+      "radiation": 0.20000000298023224
     }
   },
+  "PUF6": {
+    "corrosive": {
+      "rating": 15
+    },
+    "gaseous": {},
+    "ventradiation": {
+      "radiation": 0.10000000149011612
+    }
+  },
+  "SAS3": {
+    "corrosive": {
+      "rating": 30
+    },
+    "ventradiation": {
+      "radiation": 1.0
+    },
+    "liquid": {}
+  },
   "PAIN": {
-    "viscous": {},
-    "liquid": {},
     "corrosive": {
       "rating": 30
     },
     "poison": {
       "level": 2,
       "withering": true
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "DEATH": {
-    "viscous": {},
-    "leadcontainer": {},
-    "liquid": {},
     "corrosive": {
       "rating": 80
     },
     "poison": {
       "level": 4,
       "withering": true
-    }
+    },
+    "leadcontainer": {},
+    "viscous": {},
+    "liquid": {}
   },
   "WATZ": {
-    "viscous": {},
-    "liquid": {},
+    "corrosive": {
+      "rating": 60
+    },
+    "polluting": {
+      "release": {
+        "POISON": 5.0E-4
+      },
+      "burn": {}
+    },
     "ventradiation": {
       "radiation": 0.10000000149011612
     },
-    "corrosive": {
-      "rating": 60
-    },
-    "polluting": {
-      "release": {
-        "POISON": 5.0E-4
-      },
-      "burn": {}
-    }
+    "viscous": {},
+    "liquid": {}
   },
   "REDMUD": {
-    "viscous": {},
-    "liquid": {},
-    "leadcontainer": {},
     "corrosive": {
       "rating": 60
     },
@@ -1681,6 +1678,11 @@
       },
       "burn": {}
     },
+    "flammable": {
+      "energy": 1000
+    },
+    "leadcontainer": {},
+    "viscous": {},
     "toxin": {
       "entries": [
         {
@@ -1691,12 +1693,9 @@
         }
       ]
     },
-    "flammable": {
-      "energy": 1000
-    }
+    "liquid": {}
   },
   "FULLERENE": {
-    "liquid": {},
     "corrosive": {
       "rating": 65
     },
@@ -1705,7 +1704,8 @@
         "POISON": 2.0000001E-5
       },
       "burn": {}
-    }
+    },
+    "liquid": {}
   },
   "EGG": {
     "liquid": {}
@@ -1714,59 +1714,59 @@
     "liquid": {}
   },
   "CHLOROCALCITE_SOLUTION": {
-    "liquid": {},
-    "nocontainer": {},
     "corrosive": {
       "rating": 60
-    }
+    },
+    "nocontainer": {},
+    "liquid": {}
   },
   "CHLOROCALCITE_MIX": {
-    "liquid": {},
-    "nocontainer": {},
     "corrosive": {
       "rating": 60
-    }
+    },
+    "nocontainer": {},
+    "liquid": {}
   },
   "CHLOROCALCITE_CLEANED": {
-    "liquid": {},
-    "nocontainer": {},
     "corrosive": {
       "rating": 60
-    }
+    },
+    "nocontainer": {},
+    "liquid": {}
   },
   "POTASSIUM_CHLORIDE": {
-    "liquid": {},
-    "nocontainer": {},
     "corrosive": {
       "rating": 60
-    }
+    },
+    "nocontainer": {},
+    "liquid": {}
   },
   "CALCIUM_CHLORIDE": {
-    "liquid": {},
-    "nocontainer": {},
     "corrosive": {
       "rating": 60
-    }
+    },
+    "nocontainer": {},
+    "liquid": {}
   },
   "CALCIUM_SOLUTION": {
-    "liquid": {},
-    "nocontainer": {},
     "corrosive": {
       "rating": 60
-    }
+    },
+    "nocontainer": {},
+    "liquid": {}
   },
   "SODIUM_ALUMINATE": {
-    "liquid": {},
     "corrosive": {
       "rating": 30
-    }
+    },
+    "liquid": {}
   },
   "BAUXITE_SOLUTION": {
-    "viscous": {},
-    "liquid": {},
     "corrosive": {
       "rating": 40
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "ALUMINA": {
     "liquid": {}
@@ -1775,30 +1775,30 @@
     "liquid": {}
   },
   "FRACKSOL": {
-    "viscous": {},
-    "liquid": {},
     "corrosive": {
       "rating": 15
     },
     "poison": {
       "level": 0,
       "withering": false
-    }
+    },
+    "viscous": {},
+    "liquid": {}
   },
   "LYE": {
-    "liquid": {},
     "corrosive": {
       "rating": 40
-    }
+    },
+    "liquid": {}
   },
   "PHOSGENE": {
-    "gaseous": {},
     "polluting": {
       "release": {
         "POISON": 5.0E-4
       },
       "burn": {}
     },
+    "gaseous": {},
     "toxin": {
       "entries": [
         {
@@ -1813,13 +1813,13 @@
     }
   },
   "MUSTARDGAS": {
-    "gaseous": {},
     "polluting": {
       "release": {
         "POISON": 5.0E-4
       },
       "burn": {}
     },
+    "gaseous": {},
     "toxin": {
       "entries": [
         {
@@ -1840,7 +1840,6 @@
     }
   },
   "ESTRADIOL": {
-    "liquid": {},
     "toxin": {
       "entries": [
         {
@@ -1850,7 +1849,8 @@
           "masktype": "PARTICLE_FINE"
         }
       ]
-    }
+    },
+    "liquid": {}
   },
   "NITROGLYCERIN": {
     "liquid": {}
@@ -1864,19 +1864,19 @@
     "amat": {}
   },
   "WASTEFLUID": {
-    "viscous": {},
-    "liquid": {},
-    "ventradiation": {
-      "radiation": 0.5
-    },
-    "nocontainer": {}
-  },
-  "WASTEGAS": {
     "ventradiation": {
       "radiation": 0.5
     },
     "nocontainer": {},
-    "gaseous": {}
+    "viscous": {},
+    "liquid": {}
+  },
+  "WASTEGAS": {
+    "gaseous": {},
+    "ventradiation": {
+      "radiation": 0.5
+    },
+    "nocontainer": {}
   },
   "XPJUICE": {
     "viscous": {},
@@ -1890,49 +1890,49 @@
     "amat": {}
   },
   "PLASMA_DT": {
-    "noid": {},
+    "plasma": {},
     "nocontainer": {},
-    "plasma": {}
+    "noid": {}
   },
   "PLASMA_HD": {
-    "noid": {},
+    "plasma": {},
     "nocontainer": {},
-    "plasma": {}
+    "noid": {}
   },
   "PLASMA_HT": {
-    "noid": {},
+    "plasma": {},
     "nocontainer": {},
-    "plasma": {}
+    "noid": {}
   },
   "PLASMA_DH3": {
-    "noid": {},
+    "plasma": {},
     "nocontainer": {},
-    "plasma": {}
+    "noid": {}
   },
   "PLASMA_XM": {
-    "noid": {},
+    "plasma": {},
     "nocontainer": {},
-    "plasma": {}
+    "noid": {}
   },
   "PLASMA_BF": {
-    "noid": {},
+    "plasma": {},
     "nocontainer": {},
-    "plasma": {}
+    "noid": {}
   },
   "SMOKE": {
-    "noid": {},
     "gaseous": {},
-    "nocontainer": {}
+    "nocontainer": {},
+    "noid": {}
   },
   "SMOKE_LEADED": {
-    "noid": {},
     "gaseous": {},
-    "nocontainer": {}
+    "nocontainer": {},
+    "noid": {}
   },
   "SMOKE_POISON": {
-    "noid": {},
     "gaseous": {},
-    "nocontainer": {}
+    "nocontainer": {},
+    "noid": {}
   },
   "PHEROMONE": {
     "pheromone": {

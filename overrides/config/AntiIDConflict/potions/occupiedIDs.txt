@@ -1,4 +1,4 @@
-Total amount of occupied potion ids: 144
+Total amount of occupied potion ids: 133
 Table of occupied potion ids and their owners
 id:name(class)
 0 : potion.nutrition:toughness (ca.wescook.nutrition.potions.PotionToughness)
@@ -125,17 +125,6 @@ id:name(class)
 140 : potion.mind_control (electroblob.wizardry.potion.PotionMagicEffect)
 141 : potion.font_of_mana (electroblob.wizardry.potion.PotionMagicEffect)
 142 : potion.fear (electroblob.wizardry.potion.PotionMagicEffect)
-143 : potion.hbm_taint (com.hbm.potion.HbmPotion)
-144 : potion.hbm_radiation (com.hbm.potion.HbmPotion)
-145 : potion.hbm_bang (com.hbm.potion.HbmPotion)
-146 : potion.hbm_mutation (com.hbm.potion.HbmPotion)
-147 : potion.hbm_radx (com.hbm.potion.HbmPotion)
-148 : potion.hbm_lead (com.hbm.potion.HbmPotion)
-149 : potion.hbm_radaway (com.hbm.potion.HbmPotion)
-151 : potion.hbm_phosphorus (com.hbm.potion.HbmPotion)
-152 : potion.hbm_stability (com.hbm.potion.HbmPotion)
-153 : potion.hbm_potionsickness (com.hbm.potion.HbmPotion)
-154 : potion.hbm_death (com.hbm.potion.HbmPotion)
 1000 : potion.fluxtaint (thaumcraft.api.potions.PotionFluxTaint)
 1001 : potion.visexhaust (thaumcraft.api.potions.PotionVisExhaust)
 1002 : potion.infvisexhaust (thaumcraft.common.lib.potions.PotionInfectiousVisExhaust)

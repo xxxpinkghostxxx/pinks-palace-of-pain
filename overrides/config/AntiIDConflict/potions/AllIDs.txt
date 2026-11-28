@@ -1,5 +1,5 @@
-Total amount of free potion ids: 65492
-Total amount of occupied potion ids: 144
+Total amount of free potion ids: 65503
+Total amount of occupied potion ids: 133
 Total amount of conflicted potion ids: 0
 All ids and their position:
 0 is Occupied by potion.nutrition:toughness (ca.wescook.nutrition.potions.PotionToughness)
@@ -145,18 +145,18 @@ All ids and their position:
 140 is Occupied by potion.mind_control (electroblob.wizardry.potion.PotionMagicEffect)
 141 is Occupied by potion.font_of_mana (electroblob.wizardry.potion.PotionMagicEffect)
 142 is Occupied by potion.fear (electroblob.wizardry.potion.PotionMagicEffect)
-143 is Occupied by potion.hbm_taint (com.hbm.potion.HbmPotion)
-144 is Occupied by potion.hbm_radiation (com.hbm.potion.HbmPotion)
-145 is Occupied by potion.hbm_bang (com.hbm.potion.HbmPotion)
-146 is Occupied by potion.hbm_mutation (com.hbm.potion.HbmPotion)
-147 is Occupied by potion.hbm_radx (com.hbm.potion.HbmPotion)
-148 is Occupied by potion.hbm_lead (com.hbm.potion.HbmPotion)
-149 is Occupied by potion.hbm_radaway (com.hbm.potion.HbmPotion)
+143 is Avaible
+144 is Avaible
+145 is Avaible
+146 is Avaible
+147 is Avaible
+148 is Avaible
+149 is Avaible
 150 is Avaible
-151 is Occupied by potion.hbm_phosphorus (com.hbm.potion.HbmPotion)
-152 is Occupied by potion.hbm_stability (com.hbm.potion.HbmPotion)
-153 is Occupied by potion.hbm_potionsickness (com.hbm.potion.HbmPotion)
-154 is Occupied by potion.hbm_death (com.hbm.potion.HbmPotion)
+151 is Avaible
+152 is Avaible
+153 is Avaible
+154 is Avaible
 155 is Avaible
 156 is Avaible
 157 is Avaible

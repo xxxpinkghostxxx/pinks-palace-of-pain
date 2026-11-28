@@ -1,5 +1,5 @@
-Total amount of free biome ids: 65346
-Total amount of occupied biome ids: 190
+Total amount of free biome ids: 65349
+Total amount of occupied biome ids: 187
 Total amount of conflicted biome ids: 0
 All ids and their position:
 0 is Occupied by Ocean (biomesoplenty.common.biome.overridden.BiomeGenBOPOcean)
@@ -127,10 +127,7 @@ All ids and their position:
 122 is Occupied by Lush River (biomesoplenty.common.biome.overworld.tech.BiomeGenLushRiver)
 123 is Occupied by Dry River (biomesoplenty.common.biome.overworld.tech.BiomeGenDryRiver)
 124 is Occupied by Storage Cell (appeng.spatial.BiomeGenStorage)
-125 is Occupied by Crater (com.hbm.world.biome.BiomeGenCraterBase$BiomeGenCrater)
-126 is Occupied by Inner Crater (com.hbm.world.biome.BiomeGenCraterBase$BiomeGenCraterInner)
-127 is Occupied by Outer Crater (com.hbm.world.biome.BiomeGenCraterBase$BiomeGenCraterOuter)
-128 is Available
+125-128 is Available
 129 is Occupied by Sunflower Plains (net.minecraft.world.biome.BiomeGenPlains)
 130 is Occupied by Desert M (net.minecraft.world.biome.BiomeGenDesert)
 131 is Occupied by Extreme Hills M (net.minecraft.world.biome.BiomeGenHills)

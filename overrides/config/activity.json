@@ -1,0 +1,28 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "Gameactive",
+      "uniqueId": "fa33d761-4852-4959-9320-7431dabea019"
+    },
+    "time": 1795821201307,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/PqXtprafOI"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Gameactive",
+      "uniqueId": "fa33d761-4852-4959-9320-7431dabea019"
+    },
+    "time": 1795820073287,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/PiAYm6ceNY"
+    }
+  }
+]
