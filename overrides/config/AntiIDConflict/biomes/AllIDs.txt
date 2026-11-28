@@ -2,7 +2,7 @@ Total amount of free biome ids: 65349
 Total amount of occupied biome ids: 187
 Total amount of conflicted biome ids: 0
 All ids and their position:
-0 is Occupied by Ocean (biomesoplenty.common.biome.overridden.BiomeGenBOPOcean)
+0 is Occupied by Ocean (net.minecraft.world.biome.BiomeGenOcean)
 1 is Occupied by Plains (biomesoplenty.common.biome.overridden.BiomeGenBOPPlains)
 2 is Occupied by Desert (biomesoplenty.common.biome.overridden.BiomeGenBOPDesert)
 3 is Occupied by Extreme Hills (biomesoplenty.common.biome.overridden.BiomeGenBOPExtremeHills)
@@ -16,8 +16,8 @@ All ids and their position:
 11 is Occupied by FrozenRiver (net.minecraft.world.biome.BiomeGenRiver)
 12 is Occupied by Ice Plains (biomesoplenty.common.biome.overridden.BiomeGenBOPIcePlains)
 13 is Occupied by Ice Mountains (net.minecraft.world.biome.BiomeGenSnow)
-14 is Occupied by MushroomIsland (biomesoplenty.common.biome.overridden.BiomeGenBOPMushroomIsland)
-15 is Occupied by MushroomIslandShore (biomesoplenty.common.biome.overridden.BiomeGenBOPMushroomIsland)
+14 is Occupied by MushroomIsland (net.minecraft.world.biome.BiomeGenMushroomIsland)
+15 is Occupied by MushroomIslandShore (net.minecraft.world.biome.BiomeGenMushroomIsland)
 16 is Occupied by Beach (net.minecraft.world.biome.BiomeGenBeach)
 17 is Occupied by DesertHills (biomesoplenty.common.biome.overridden.BiomeGenBOPDesert)
 18 is Occupied by ForestHills (biomesoplenty.common.biome.overridden.BiomeGenBOPForest)

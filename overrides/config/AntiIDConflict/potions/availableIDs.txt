@@ -1,4 +1,4 @@
-Total amount of free potion ids: C:\Minecraft\CurseForge\Instances\Pink's Palace of Pain (Dev)\config\AntiIDConflict\potions\availableIDs.txt
+Total amount of free potion ids: /home/pink/Documents/curseforge/minecraft/Instances/Pink's Palace of Pain (1)/config/AntiIDConflict/potions/availableIDs.txt
 List of free potion ids:
 29
 30
